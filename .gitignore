@@ -1,0 +1,9 @@
+# Runtime data written by the hub (turn logs, caches)
+.hub/
+
+# macOS
+.DS_Store
+
+# Secrets, never commit
+.env
+.env.*

@@ -1,16 +1,19 @@
 # Global Personal Rules (`AGENTS.md`)
 
-This directory (`BRAIN_DIR`) is Luka's personal Global Brain shared across all projects.
+This directory (`BRAIN_DIR`, `~/luka-brain`) is Luka's personal Global Brain. It holds only lessons and preferences that apply to every repo. Project and hub decisions, state and lessons live in each repo (`docs/adr`, its state file, `docs/LESSONS.md`).
 
 ## Boundaries
-- Personal accounts only (`kljajic-luka` GitHub, personal Claude Pro, single primary Google AI Pro `agy` CLI).
+- Personal accounts only: GitHub `kljajic-luka`, Luka's personal Claude login (`CLAUDE_CONFIG_DIR=~/.claude-personal`), and up to three of Luka's own Google AI Pro accounts for `agy`, each signed in once in its own hub folder.
+- Google accounts: the hub suggests a switch when one runs low and Luka confirms it with one click. No silent pooling or automatic rotation. Luka accepts the Google ToS risk.
 - Never use HireAI/company logins, NebCore, NebGuard, or work credentials.
-- `$0` extra API spend in v1; no multi-account Google key rotation (Google APIs ToS 2(d)).
-- Never push, create remotes, deploy, or spend money without explicit confirmation.
+- `$0` extra API spend; no paid `GEMINI_API_KEY`.
+- Git: work on a `<type>/<slug>` branch and commit only after Luka confirms. Luka pushes; an agent pushes a branch or opens a PR only when he asks. Never push or force-push `main`; Luka merges.
+- Never create remotes, deploy, or spend money without explicit confirmation.
 
 ## Knowledge Layout
-- `PROFILE.md`: Personal preferences, agent split, and working style.
-- `STATE.md`: Active global focus across `Done`, `In flight`, `Next`, and `Open questions`.
+- `PROFILE.md`: Working style and agent split.
+- `lessons/`: Cross-project lessons (mistake → rule).
+- `decisions/`: Cross-project decisions only.
 - `ideas/`: Cross-project ideas (`YYYY-MM-DD-slug.md`).
 - `adr/`: Cross-project Architecture Decision Records (`NNNN-slug.md`).
 - `personas/`: Reusable company-role personas (`@grok-pm`, `@grok-critic`, `@grok-ops`).

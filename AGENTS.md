@@ -7,7 +7,8 @@ This directory (`BRAIN_DIR`, `~/luka-brain`) is Luka's personal Global Brain. It
 - Google accounts: the hub suggests a switch when one runs low and Luka confirms it with one click. No silent pooling or automatic rotation. Luka accepts the Google ToS risk.
 - Never use HireAI/company logins, NebCore, NebGuard, or work credentials.
 - `$0` extra API spend; no paid `GEMINI_API_KEY`.
-- Git: work on a `<type>/<slug>` branch and commit only after Luka confirms. Luka pushes; an agent pushes a branch or opens a PR only when he asks. Never push or force-push `main`; Luka merges.
+- One exception (hub ADR 0044): a research-only `HUB_DEEP_RESEARCH_API_KEY` that draws only on one Google AI Pro account's included monthly Gemini API credits, under a spend cap at that amount. Only the hub uses it, to run Gemini Deep Research when Luka says to send.
+- Git: work on a `<type>/<slug>` branch, commit logical Conventional Commits, push feature branches, open PRs, wait for checks/CI to pass, and squash-merge + delete the branch on personal `kljajic-luka` repos. Never commit on, push to, or force-push `main`; never use HireAI/company GitHub or work logins.
 - Never create remotes, deploy, or spend money without explicit confirmation.
 
 ## Knowledge Layout

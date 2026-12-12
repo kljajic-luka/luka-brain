@@ -12,7 +12,11 @@ This directory (`BRAIN_DIR`, `~/luka-brain`) is Luka's personal Global Brain. It
 - Never create remotes, deploy, or spend money without explicit confirmation.
 
 ## Knowledge Layout
-- `PROFILE.md`: Working style and agent split.
+- `core.md`: the always-on owner model (goals, taste, no-gos, how to work with Luka). Hard cap 1,400 tokens / 5,600 chars / 90 lines, checked by the hub.
+- `topics/`: on-demand topic pages (frontmatter `sensitivity: cloud_safe` or `local_only`).
+- `private/`: local only, never sent to any cloud engine.
+- `generated/`: derived by `npm run brain -- compile` in the hub (ignored by git; never edit).
+- `PROFILE.md`: a short pointer to `core.md`, kept for older tools.
 - `lessons/`: Cross-project lessons (mistake → rule).
 - `decisions/`: Cross-project decisions only.
 - `ideas/`: Cross-project ideas (`YYYY-MM-DD-slug.md`).

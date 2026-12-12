@@ -7,3 +7,7 @@
 # Secrets, never commit
 .env
 .env.*
+generated/
+# private/ never leaves this Mac, not even to GitHub
+private/*
+!private/README.md
